@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import 'tailwindcss';
+
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+
+  --color-primary: #0b5394;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #3d85c5;
+  --color-secondary-content: #ffffff;
+
+  --color-accent: #6fa8dd;
+  --color-accent-content: #073762;
+
+  --color-neutral: #073762;
+  --color-neutral-content: #ffffff;
+
+  --color-base-100: #ffffff;
+  --color-base-200: #f4f8fc;
+  --color-base-300: #e3eef9;
+
+  --color-info: #9fc5e9;
+  --color-success: #3d85c5;
+  --color-warning: #6fa8dd;
+  --color-error: #073762;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Poppins', sans-serif;
+}

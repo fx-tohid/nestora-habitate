@@ -1,0 +1,171 @@
+[
+    {
+        "id": 1,
+        "estate_title": "Luxury Lake View Villa",
+        "segment_name": "Residential",
+        "description": "A stunning lake-facing villa with modern architecture, spacious interiors, and premium finishes.",
+        "price": "$450,000",
+        "status": "sale",
+        "area": "3500 sq ft",
+        "location": "Gulshan, Dhaka",
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+        "facilities": [
+            "Living Room",
+            "Swimming Pool",
+            "Modern Kitchen",
+            "Garage"
+        ],
+        "bedrooms": 5,
+        "bathrooms": 4
+    },
+    {
+        "id": 2,
+        "estate_title": "Modern City Apartment",
+        "segment_name": "Residential",
+        "description": "A stylish apartment located in the heart of the city with easy access to all amenities.",
+        "price": "$1200/month",
+        "status": "rent",
+        "area": "1200 sq ft",
+        "location": "Banani, Dhaka",
+        "image": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+        "facilities": [
+            "Living Room",
+            "Gym",
+            "Security",
+            "Elevator"
+        ],
+        "bedrooms": 3,
+        "bathrooms": 2
+    },
+    {
+        "id": 3,
+        "estate_title": "Family Townhouse",
+        "segment_name": "Residential",
+        "description": "Perfect townhouse for families with a quiet environment and nearby schools.",
+        "price": "$280,000",
+        "status": "sale",
+        "area": "2200 sq ft",
+        "location": "Dhanmondi, Dhaka",
+        "image": "https://images.unsplash.com/photo-1572120360610-d971b9d7767c",
+        "facilities": [
+            "Living Room",
+            "Garden",
+            "Parking",
+            "Kitchen"
+        ],
+        "bedrooms": 4,
+        "bathrooms": 3
+    },
+    {
+        "id": 4,
+        "estate_title": "Cozy Studio Apartment",
+        "segment_name": "Residential",
+        "description": "Affordable and compact studio apartment ideal for singles or students.",
+        "price": "$600/month",
+        "status": "rent",
+        "area": "600 sq ft",
+        "location": "Mirpur, Dhaka",
+        "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb",
+        "facilities": [
+            "Living Space",
+            "Kitchen",
+            "Security"
+        ],
+        "bedrooms": 1,
+        "bathrooms": 1
+    },
+    {
+        "id": 5,
+        "estate_title": "Premium Duplex House",
+        "segment_name": "Residential",
+        "description": "A luxurious duplex house with elegant design and premium facilities.",
+        "price": "$520,000",
+        "status": "sale",
+        "area": "4000 sq ft",
+        "location": "Uttara, Dhaka",
+        "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+        "facilities": [
+            "Living Room",
+            "Swimming Pool",
+            "Garage",
+            "Rooftop"
+        ],
+        "bedrooms": 6,
+        "bathrooms": 5
+    },
+    {
+        "id": 6,
+        "estate_title": "Suburban Family Home",
+        "segment_name": "Residential",
+        "description": "A peaceful suburban home perfect for family living with green surroundings.",
+        "price": "$300,000",
+        "status": "sale",
+        "area": "2500 sq ft",
+        "location": "Bashundhara R/A, Dhaka",
+        "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6",
+        "facilities": [
+            "Living Room",
+            "Garden",
+            "Garage",
+            "Security"
+        ],
+        "bedrooms": 4,
+        "bathrooms": 3
+    },
+    {
+        "id": 7,
+        "estate_title": "High-Rise Luxury Condo",
+        "segment_name": "Residential",
+        "description": "Enjoy skyline views from this high-rise luxury condo with premium amenities.",
+        "price": "$2000/month",
+        "status": "rent",
+        "area": "1800 sq ft",
+        "location": "Gulshan 2, Dhaka",
+        "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00",
+        "facilities": [
+            "Swimming Pool",
+            "Gym",
+            "Elevator",
+            "Security"
+        ],
+        "bedrooms": 3,
+        "bathrooms": 3
+    },
+    {
+        "id": 8,
+        "estate_title": "Elegant Bungalow",
+        "segment_name": "Residential",
+        "description": "A classic bungalow with a modern twist, surrounded by greenery.",
+        "price": "$380,000",
+        "status": "sale",
+        "area": "2700 sq ft",
+        "location": "Baridhara, Dhaka",
+        "image": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6",
+        "facilities": [
+            "Living Room",
+            "Garden",
+            "Parking",
+            "Kitchen"
+        ],
+        "bedrooms": 4,
+        "bathrooms": 3
+    },
+    {
+        "id": 9,
+        "estate_title": "Affordable Rental Flat",
+        "segment_name": "Residential",
+        "description": "Budget-friendly rental flat with essential facilities in a convenient location.",
+        "price": "$800/month",
+        "status": "rent",
+        "area": "900 sq ft",
+        "location": "Mohammadpur, Dhaka",
+        "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267",
+        "facilities": [
+            "Living Room",
+            "Kitchen",
+            "Security"
+        ],
+        "bedrooms": 2,
+        "bathrooms": 1
+    }
+]
