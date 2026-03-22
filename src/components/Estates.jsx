@@ -1,6 +1,7 @@
 import React, { use } from 'react';
 
 import EstateCard from './EstateCard';
+import { Link } from 'react-router';
 
 const Estates = ({ dataPromise }) => {
 
@@ -17,12 +18,13 @@ const Estates = ({ dataPromise }) => {
                 </h2>
 
                 {/* View All Link / Button */}
-                <a
+                <Link
+                to={'/services'}
                     href="#all-homes"
                     className="text-primary font-semibold hover:underline text-lg md:text-xl"
                 >
                     View All Homes
-                </a>
+                </Link>
             </div>
             <div className='grid grid-cols-4 gap-2'>
                 {
