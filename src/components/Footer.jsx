@@ -4,13 +4,13 @@ import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/f
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-gray-300 mt-16">
+    <footer className="bg-gray-900 text-gray-300">
       <div className="container mx-auto px-6 py-12 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
 
         {/* Brand */}
         <div>
           <h2 className="text-2xl font-bold text-white mb-4">
-            <span className="text-primary underline">Nest</span>ora Habitate
+            <span className="text-secondary underline">Nest</span>ora Habitate
           </h2>
           <p className="text-sm leading-relaxed">
             Discover premium residential properties tailored to your lifestyle.
@@ -38,11 +38,11 @@ const Footer = () => {
         <div>
           <h3 className="text-white text-lg font-semibold mb-4">Quick Links</h3>
           <ul className="space-y-2">
-            <li><Link to="/" className="hover:text-primary transition">Home</Link></li>
-            <li><Link to="/services" className="hover:text-primary transition">Services</Link></li>
-            <li><Link to="/blogs" className="hover:text-primary transition">Blogs</Link></li>
-            <li><Link to="/about" className="hover:text-primary transition">About Us</Link></li>
-            <li><Link to="/contact" className="hover:text-primary transition">Contact</Link></li>
+            <li><Link to="/" className="hover:text-secondary transition hover:underline">Home</Link></li>
+            <li><Link to="/services" className="hover:text-secondary transition hover:underline">Services</Link></li>
+            <li><Link to="/blogs" className="hover:text-secondary transition hover:underline">Blogs</Link></li>
+            <li><Link to="/about" className="hover:text-secondary transition hover:underline">About Us</Link></li>
+            <li><Link to="/contact" className="hover:text-secondary transition hover:underline">Contact</Link></li>
           </ul>
         </div>
 
@@ -69,7 +69,7 @@ const Footer = () => {
               placeholder="Your email"
               className="w-full px-4 py-2 rounded bg-gray-800 text-white outline-none"
             />
-            <button className="px-5 py-2 bg-primary text-white rounded hover:bg-primary/90 transition">
+            <button className="px-5 py-2 bg-primary hover:bg-secondary cursor-pointer text-white rounded  transition">
               Subscribe
             </button>
           </div>

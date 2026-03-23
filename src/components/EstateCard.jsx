@@ -5,6 +5,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 import 'animate.css';
 import Swal from 'sweetalert2'
+import { Link } from 'react-router';
 // import withReactContent from 'sweetalert2-react-content'
 
 const EstateCard = ({ estates }) => {
@@ -35,10 +36,7 @@ const EstateCard = ({ estates }) => {
     const { estate_title, segment_name, description, price, status, area, location, image, facilities, bedrooms, bathrooms, id } = estates;
 
     return (
-        <div data-aos="fade-up"
-            data-aos-duration="1500"
-            data-aos-offset="200"
-            data-aos-once="true"
+        <div 
             className="w-full max-w-sm mx-auto my-8 bg-white border border-gray-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300">
 
             {/* Image */}
@@ -48,7 +46,7 @@ const EstateCard = ({ estates }) => {
                     src={image}
                     alt="Luxury Home"
                 />
-                <span className="absolute top-3 left-3 px-3 py-1 bg-secondary text-white rounded-full text-sm font-semibold shadow">
+                <span className="absolute badge badge-secondary top-3 left-3 px-3 py-1 bg-secondary text-white rounded-full text-sm font-semibold shadow">
                     For {status}
                 </span>
             </div>
@@ -85,9 +83,9 @@ const EstateCard = ({ estates }) => {
                 </div>
 
                 {/* Button */}
-                <button onClick={() => handleViewDetails(id)} className="w-full cursor-pointer mt-6 py-3 bg-primary text-white rounded-2xl font-semibold hover:bg-primary/90 transition">
+                <Link to={`/services/${id}`} className="w-full btn btn-primary cursor-pointer mt-6 py-3 bg-primary text-white rounded-2xl font-semibold hover:bg-primary/90 transition">
                     View Property
-                </button>
+                </Link>
             </div>
         </div>
     );

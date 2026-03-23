@@ -5,12 +5,15 @@ import App from './App.jsx'
 import router from './routes/router.jsx'
 import { RouterProvider } from 'react-router'
 import { HelmetProvider } from 'react-helmet-async'
+import AuthProvider from './provider/AuthProvider.jsx'
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <HelmetProvider>
-      <RouterProvider router={router} />
+      <AuthProvider>
+        <RouterProvider router={router} />
+      </AuthProvider>
     </HelmetProvider>
   </StrictMode>,
 )

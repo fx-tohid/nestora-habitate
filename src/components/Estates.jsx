@@ -9,7 +9,10 @@ const Estates = ({ dataPromise }) => {
     console.log(datas)
 
     return (
-        <div className='w-10/12 mx-auto'>
+        <div className='w-10/12 mx-auto' data-aos="fade-up"
+            data-aos-duration="500"
+            data-aos-offset="200"
+            data-aos-once="true">
             {/* This is hello world */}
             <div className="flex justify-between items-center mt-9 mb-6">
                 {/* Section Title */}
@@ -26,9 +29,9 @@ const Estates = ({ dataPromise }) => {
                     View All Homes
                 </Link>
             </div>
-            <div className='grid grid-cols-4 gap-2'>
+            <div className='grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-2'>
                 {
-                    datas.slice(0, 4).map(data => <EstateCard estates={data} />)
+                    datas.slice(0, 4).map(data => <EstateCard key={data.id} estates={data} />)
                 }
             </div>
         </div>

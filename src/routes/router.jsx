@@ -4,6 +4,8 @@ import Root from '../layouts/Root';
 import Home from '../pages/Home';
 import EstateDetails from '../pages/EstateDetails';
 import Services from '../pages/Services';
+import Register from '../pages/Register';
+import Login from '../pages/Login';
 
 const router = createBrowserRouter([
     {
@@ -17,11 +19,20 @@ const router = createBrowserRouter([
             {
                 path: '/services',
                 Component: Services,
-                loader: ()=> fetch('/estatesData.json')
+                loader: () => fetch('/estatesData.json')
             },
             {
                 path: '/services/:id',
                 Component: EstateDetails,
+                loader: () => fetch('/estatesData.json')
+            },
+            {
+                path: '/register',
+                Component: Register,
+            },
+            {
+                path: '/login',
+                Component: Login,
             }
         ]
     }

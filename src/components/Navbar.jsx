@@ -3,6 +3,10 @@ import { Link, NavLink } from 'react-router';
 import '../styles/Navbar.css';
 
 const Navbar = () => {
+
+
+    
+
     return (
         <header className="bg-white shadow-sm sticky top-0 z-50">
             <div className="w-10/12 mx-auto flex items-center justify-between px-3 lg:px-6 py-5 lg:py-6">
@@ -36,9 +40,9 @@ const Navbar = () => {
                     </NavLink>
 
                     {/* Login Button */}
-                    <button className="ml-4 px-10 btn py-6 btn-primary text-xl text-white rounded-lg font-semibold shadow-md hover:shadow-lg transition">
+                    <Link to="/login" className="ml-4 px-10 btn py-6 btn-primary text-xl text-white rounded-lg font-semibold shadow-md hover:shadow-lg transition">
                         Login
-                    </button>
+                    </Link>
                 </nav>
 
                 {/* Mobile Menu */}
@@ -64,7 +68,7 @@ const Navbar = () => {
                         <li><NavLink to="/blogs" className="active">Blogs</NavLink></li>
                         <li><NavLink to="/about" className="active">About</NavLink></li>
                         <li><NavLink to="/contact" className="active">Contact</NavLink></li>
-                        <li><button className="btn btn-primary w-full mt-2">Login</button></li>
+                        <li><Link to="/login" className="btn btn-primary w-full mt-2">Login</Link></li>
                     </ul>
                 </div>
             </div>
