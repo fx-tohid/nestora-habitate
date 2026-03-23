@@ -13,17 +13,6 @@ const EstateCard = ({ estates }) => {
     // const MySwal = withReactContent(Swal)
 
 
-    const handleViewDetails = (id) => {
-
-        
-
-        Swal.fire({
-            title: 'Something went wrong...',
-            text: `You arent logged in, login to access this product '${estates.estate_title}'`,
-            icon: 'error',
-            confirmButtonText: 'Ahh ok got it!!'
-        })
-    }
 
     useEffect(() => {
         AOS.init({
@@ -78,7 +67,7 @@ const EstateCard = ({ estates }) => {
                 <h4 className='mt-4 text-xl font-semibold'>Facilities:</h4>
                 <div className="grid grid-cols-2 gap-3 mt-1 text-gray-700">
                     {
-                        facilities.map(face => <p className="flex items-center gap-2"><IoCheckmarkDoneSharp size={20} />{face}</p>)
+                        facilities.map((face, idx) => <p key={idx} className="flex items-center gap-2"><IoCheckmarkDoneSharp size={20} />{face}</p>)
                     }
                 </div>
 

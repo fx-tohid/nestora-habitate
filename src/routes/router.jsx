@@ -6,6 +6,7 @@ import EstateDetails from '../pages/EstateDetails';
 import Services from '../pages/Services';
 import Register from '../pages/Register';
 import Login from '../pages/Login';
+import Loading from '../components/Loading';
 
 const router = createBrowserRouter([
     {
@@ -19,12 +20,14 @@ const router = createBrowserRouter([
             {
                 path: '/services',
                 Component: Services,
-                loader: () => fetch('/estatesData.json')
+                loader: () => fetch('/estatesData.json'),
+                HydrateFallback: Loading,
             },
             {
                 path: '/services/:id',
                 Component: EstateDetails,
-                loader: () => fetch('/estatesData.json')
+                loader: () => fetch('/estatesData.json'),
+                HydrateFallback: Loading,
             },
             {
                 path: '/register',

@@ -1,11 +1,12 @@
-import React from 'react';
+import React, { use } from 'react';
 import { Link, NavLink } from 'react-router';
 import '../styles/Navbar.css';
+import { AuthContext } from '../provider/AuthProvider';
 
 const Navbar = () => {
 
 
-    
+    const { user } = use(AuthContext);
 
     return (
         <header className="bg-white shadow-sm sticky top-0 z-50">
@@ -40,9 +41,23 @@ const Navbar = () => {
                     </NavLink>
 
                     {/* Login Button */}
-                    <Link to="/login" className="ml-4 px-10 btn py-6 btn-primary text-xl text-white rounded-lg font-semibold shadow-md hover:shadow-lg transition">
-                        Login
-                    </Link>
+
+                    {
+                        !user ? <Link to="/login" className="ml-4 px-10 btn py-6 btn-primary text-xl text-white rounded-lg font-semibold shadow-md hover:shadow-lg transition">Login</Link> : <div className="relative group w-fit cursor-pointer">
+
+                            <img
+                                src={user.photoURL}
+                                alt="profile"
+                                className="w-10 h-10 md:w-12 md:h-12 rounded-full p-0.5 object-cover border-2 border-primary shadow-sm"
+                            />
+
+                            <div className="absolute left-1/2 -translate-x-1/2 top-full mt-2 bg-black text-white text-sm px-3 py-1 rounded-lg opacity-0 group-hover:opacity-100 transition duration-300 whitespace-nowrap pointer-events-none">
+                                {user.displayName}
+                            </div>
+
+                        </div>
+
+                    }
                 </nav>
 
                 {/* Mobile Menu */}
@@ -68,7 +83,10 @@ const Navbar = () => {
                         <li><NavLink to="/blogs" className="active">Blogs</NavLink></li>
                         <li><NavLink to="/about" className="active">About</NavLink></li>
                         <li><NavLink to="/contact" className="active">Contact</NavLink></li>
-                        <li><Link to="/login" className="btn btn-primary w-full mt-2">Login</Link></li>
+                        {
+                            !user ? <li><Link to="/login" className="btn btn-primary w-full mt-2">Login</Link></li> : <h2>Test</h2>
+                        }
+
                     </ul>
                 </div>
             </div>

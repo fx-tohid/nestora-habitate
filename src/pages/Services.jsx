@@ -21,7 +21,7 @@ const Services = () => {
             </div>
             <div className='grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-2'>
                 {
-                    datas.map(data => <EstateCard estates={data} />)
+                    datas.map(data => <EstateCard key={data.id} estates={data} />)
                 }
             </div>
         </div>
